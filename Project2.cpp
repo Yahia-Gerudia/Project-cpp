@@ -243,7 +243,7 @@ void StartGame()
         Question();
         cout << endl
              << "Do you want to play again? (Y/N): ";
-        while (!(cin >> PlayAgain) || (PlayAgain != 'y' && PlayAgain != 'Y'))
+        while (!(cin >> PlayAgain))
         {
             cout << "Input is Not Valid, Do You Want to Play again ? Plaese Enter( y OR Y):";
             cin.clear();

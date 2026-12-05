@@ -9,5 +9,3 @@ cmake-build-release/
 .main.cpp
 .Project1.cpp
 .Project3.cpp
-.Usecase.puml
-.Usecase2.puml
