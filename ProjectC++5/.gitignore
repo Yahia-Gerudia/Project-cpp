@@ -6,6 +6,4 @@ build/
 cmake-build-debug/
 cmake-build-release/
 .vscode/
-.main.cpp
 .Project1.cpp
-.Project3.cpp
